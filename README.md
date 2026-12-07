@@ -66,6 +66,11 @@ This channel contains system data about the hardware and firmware as well as run
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+
+- Security vulnerabilities fixed
+- Dependencies updated
+
 ### 0.0.18 (2026-10-14)
 
 - Fixed issues from adapter checker
