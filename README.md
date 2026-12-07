@@ -92,6 +92,9 @@ This channel contains system data about the hardware and firmware as well as run
 - (copilot) Adapter requires node.js >= 22 now
 - Warning [W5039] fixed
 
+### Older Versions
+For older changelog entries see [CHANGELOG_OLD.md](./CHANGELOG_OLD.md)
+
 ## License
 
 Copyright (c) 2025-2026 N-b-dy <daten4me@gmx.de>
