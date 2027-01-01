@@ -102,7 +102,7 @@ For older changelog entries see [CHANGELOG_OLD.md](./CHANGELOG_OLD.md)
 
 ## License
 
-Copyright (c) 2025-2026 N-b-dy <daten4me@gmx.de>
+Copyright (c) 2025-2027 N-b-dy <daten4me@gmx.de>
 
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
